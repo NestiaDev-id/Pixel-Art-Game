@@ -1,31 +1,62 @@
-[gd_resource type="BoneMap" format=3 uid="uid://dpvaa6o1j6f8"]
+[gd_resource type="BoneMap" format=3]
 
-[sub_resource type="BoneMapProfileHumanoid" id="BoneMapProfileHumanoid_sigrika"]
+[sub_resource type="SkeletonProfileHumanoid" id="SkeletonProfileHumanoid_6vaxy"]
 
 [resource]
-profile = SubResource("BoneMapProfileHumanoid_sigrika")
-bonemap = {
-"Chest": &"上半身1",
-"Head": &"頭",
-"Hips": &"下半身",
-"LeftFoot": &"足首.L",
-"LeftHand": &"手首.L",
-"LeftLowerArm": &"ひじ.L",
-"LeftLowerLeg": &"ひざ.L",
-"LeftShoulder": &"肩.L",
-"LeftToes": &"つま先.L",
-"LeftUpperArm": &"腕.L",
-"LeftUpperLeg": &"足.L",
-"Neck": &"首",
-"RightFoot": &"足首.R",
-"RightHand": &"手首.R",
-"RightLowerArm": &"ひじ.R",
-"RightLowerLeg": &"ひざ.R",
-"RightShoulder": &"肩.R",
-"RightToes": &"つま先.R",
-"RightUpperArm": &"腕.R",
-"RightUpperLeg": &"足.R",
-"Root": &"全ての親",
-"Spine": &"上半身",
-"UpperChest": &"上半身2"
-}
+profile = SubResource("SkeletonProfileHumanoid_6vaxy")
+bone_map/Root = &""
+bone_map/Hips = &"腰"
+bone_map/Spine = &"上半身"
+bone_map/Chest = &"上半身1"
+bone_map/UpperChest = &"上半身2"
+bone_map/Neck = &"首"
+bone_map/Head = &"頭"
+bone_map/LeftEye = &""
+bone_map/RightEye = &""
+bone_map/Jaw = &""
+bone_map/LeftShoulder = &"肩.L"
+bone_map/LeftUpperArm = &"腕.L"
+bone_map/LeftLowerArm = &"ひじ.L"
+bone_map/LeftHand = &"手首.L"
+bone_map/LeftThumbMetacarpal = &""
+bone_map/LeftThumbProximal = &""
+bone_map/LeftThumbDistal = &""
+bone_map/LeftIndexProximal = &""
+bone_map/LeftIndexIntermediate = &""
+bone_map/LeftIndexDistal = &""
+bone_map/LeftMiddleProximal = &""
+bone_map/LeftMiddleIntermediate = &""
+bone_map/LeftMiddleDistal = &""
+bone_map/LeftRingProximal = &""
+bone_map/LeftRingIntermediate = &""
+bone_map/LeftRingDistal = &""
+bone_map/LeftLittleProximal = &""
+bone_map/LeftLittleIntermediate = &""
+bone_map/LeftLittleDistal = &""
+bone_map/RightShoulder = &"肩.R"
+bone_map/RightUpperArm = &"腕.R"
+bone_map/RightLowerArm = &"ひじ.R"
+bone_map/RightHand = &"手首.R"
+bone_map/RightThumbMetacarpal = &""
+bone_map/RightThumbProximal = &""
+bone_map/RightThumbDistal = &""
+bone_map/RightIndexProximal = &""
+bone_map/RightIndexIntermediate = &""
+bone_map/RightIndexDistal = &""
+bone_map/RightMiddleProximal = &""
+bone_map/RightMiddleIntermediate = &""
+bone_map/RightMiddleDistal = &""
+bone_map/RightRingProximal = &""
+bone_map/RightRingIntermediate = &""
+bone_map/RightRingDistal = &""
+bone_map/RightLittleProximal = &""
+bone_map/RightLittleIntermediate = &""
+bone_map/RightLittleDistal = &""
+bone_map/LeftUpperLeg = &"足D.L"
+bone_map/LeftLowerLeg = &"ひざD.L"
+bone_map/LeftFoot = &"足首D.L"
+bone_map/LeftToes = &"足先EX.L"
+bone_map/RightUpperLeg = &"足D.R"
+bone_map/RightLowerLeg = &"ひざD.R"
+bone_map/RightFoot = &"足首D.R"
+bone_map/RightToes = &"足先EX.R"

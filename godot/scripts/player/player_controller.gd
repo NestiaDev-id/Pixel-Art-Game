@@ -12,16 +12,23 @@ extends CharacterBody3D
 @export var gravity_multiplier: float = 1.0
 @export var fall_reset_y: float = -20.0
 
+@export_group("Animation")
+@export var anim_blend_time: float = 0.15
+@export var jump_start_offset: float = 0.68
+@export var sprint_anim: StringName = &"run"
+
 # Node references
 @onready var model_pivot: Node3D = $ModelPivot
 @onready var collision_shape: CollisionShape3D = $CollisionShape3D
 @onready var camera_arm: SpringArm3D = get_node_or_null("CameraArm")
+@onready var animation_player: AnimationPlayer = get_node_or_null("AnimationPlayer")
 
 # Physics properties
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
 var current_speed: float = 0.0
 var is_sprinting: bool = false
 var _last_safe_position: Vector3 = Vector3.ZERO
+var _current_anim: StringName = &""
 
 func _ready() -> void:
 	# Konfigurasi floor snapping agar perpindahan di tangga sekolah (20 cm) mulus
@@ -94,9 +101,33 @@ func _physics_process(delta: float) -> void:
 	# 6. Eksekusi Gerakan Karakter
 	move_and_slide()
 
-	# 7. Simpan posisi aman saat menapak & safety net anti jatuh ke void
+	# 7. Sinkronisasi animasi idle / walk / run / jump
+	_update_animation()
+
+	# 8. Simpan posisi aman saat menapak & safety net anti jatuh ke void
 	if is_on_floor():
 		_last_safe_position = global_position
 	elif global_position.y < fall_reset_y:
 		velocity = Vector3.ZERO
 		global_position = _last_safe_position + Vector3(0.0, 0.25, 0.0)
+
+func _update_animation() -> void:
+	if animation_player == null:
+		return
+
+	var desired: StringName = &"idle"
+	if not is_on_floor():
+		desired = &"jump"
+	elif current_speed > 0.25:
+		desired = sprint_anim if is_sprinting else &"walk"
+
+	if desired == _current_anim and (desired == &"jump" or animation_player.is_playing()):
+		return
+
+	_current_anim = desired
+	if desired == &"jump":
+		animation_player.play(&"jump", 0.08, 0.85)
+		if jump_start_offset > 0.0:
+			animation_player.seek(jump_start_offset, true)
+	else:
+		animation_player.play(desired, anim_blend_time, 1.0)
