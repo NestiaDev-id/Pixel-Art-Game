@@ -303,6 +303,12 @@ size = Vector3(700, 120, 20)
 [sub_resource type="BoxShape3D" id="BoxShape3D_boundary_ns"]
 size = Vector3(20, 120, 940)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_south_floor_east"]
+size = Vector3(91.9, 0.4, 59.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_south_floor_west"]
+size = Vector3(99, 0.4, 55.9)
+
 [sub_resource type="SphereShape3D" id="SphereShape3D_test_ball"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_test_ball"]
@@ -866,6 +872,18 @@ shape = SubResource("BoxShape3D_boundary_ns")
 [node name="Wall_East" type="CollisionShape3D" parent="Environment/BoundaryColliders" unique_id=1625289821]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 520, 50, -300)
 shape = SubResource("BoxShape3D_boundary_ns")
+
+[node name="GroundFixColliders" type="StaticBody3D" parent="Environment"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="SouthFloor_East_Line03" type="CollisionShape3D" parent="Environment/GroundFixColliders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.45, 0.683, 79.85)
+shape = SubResource("BoxShape3D_south_floor_east")
+
+[node name="SouthFloor_West_Line03" type="CollisionShape3D" parent="Environment/GroundFixColliders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.3, 0.683, 99.45)
+shape = SubResource("BoxShape3D_south_floor_west")
 
 [node name="PhysicsTestBall" type="RigidBody3D" parent="." unique_id=11555209]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)

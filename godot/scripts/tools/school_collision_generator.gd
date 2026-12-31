@@ -16,7 +16,7 @@ const FLOOR_MATERIALS = ["floor_slab", "楼板"]
 const STAIRS_MATERIALS = ["stairs", "stairs_alt", "台阶", "台阶ss"]
 const WALL_MATERIALS = ["wall_gray", "wall_gray_2", "wall_gray_2b", "wall_white", "wall_white_alt", "灰墙", "灰墙2", "灰墙22", "白墙", "白墙s"]
 const RAILING_MATERIALS = ["railing_metal", "glass_railing", "glass_railing_2", "栏杆", "栏杆玻璃", "栏杆玻璃2"]
-const GROUND_MATERIALS = ["paving_1", "road", "curb", "zebra_crossing", "line_yellow", "grass_field_large", "grass_field_large_alt", "grass_2", "courtyard", "大草地", "大草地ss", "草地-2", "铺地-1", "马路ss", "路牙", "斑马线", "黄线", "院子"]
+const GROUND_MATERIALS = ["paving_1", "road", "curb", "zebra_crossing", "line_yellow", "grass_field_large", "grass_field_large_alt", "grass_2", "courtyard", "custom_material", "大草地", "大草地ss", "草地-2", "铺地-1", "马路ss", "路牙", "斑马线", "黄线", "院子", "自己做的"]
 
 func _run() -> void:
 	var editor_interface = get_editor_interface()

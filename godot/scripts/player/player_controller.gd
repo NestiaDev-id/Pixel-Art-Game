@@ -10,6 +10,7 @@ extends CharacterBody3D
 @export_group("Jump & Gravity")
 @export var jump_velocity: float = 4.5
 @export var gravity_multiplier: float = 1.0
+@export var fall_reset_y: float = -20.0
 
 # Node references
 @onready var model_pivot: Node3D = $ModelPivot
@@ -20,6 +21,7 @@ extends CharacterBody3D
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
 var current_speed: float = 0.0
 var is_sprinting: bool = false
+var _last_safe_position: Vector3 = Vector3.ZERO
 
 func _ready() -> void:
 	# Konfigurasi floor snapping agar perpindahan di tangga sekolah (20 cm) mulus
@@ -27,6 +29,7 @@ func _ready() -> void:
 	floor_constant_speed = true
 	floor_stop_on_slope = true
 	floor_max_angle = deg_to_rad(50.0)
+	_last_safe_position = global_position
 	
 	# Sembunyikan mesh visualizer collider MMD (482 rigid body kapsul)
 	_hide_rigid_body_meshes(model_pivot)
@@ -90,3 +93,10 @@ func _physics_process(delta: float) -> void:
 	
 	# 6. Eksekusi Gerakan Karakter
 	move_and_slide()
+
+	# 7. Simpan posisi aman saat menapak & safety net anti jatuh ke void
+	if is_on_floor():
+		_last_safe_position = global_position
+	elif global_position.y < fall_reset_y:
+		velocity = Vector3.ZERO
+		global_position = _last_safe_position + Vector3(0.0, 0.25, 0.0)
