@@ -1,9 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://bpl0player001"]
+[gd_scene load_steps=7 format=3 uid="uid://bpl0player001"]
 
 [ext_resource type="Script" uid="uid://c7xpy3r0player" path="res://scripts/player/player_controller.gd" id="1_controller"]
 [ext_resource type="Script" uid="uid://d8yqz4s0camera" path="res://scripts/player/camera_controller.gd" id="2_camera"]
 [ext_resource type="PackedScene" uid="uid://tkh2lsx7hk8n" path="res://assets/models/Untitled_sigrika.glb" id="3_sigrika"]
 [ext_resource type="AnimationLibrary" path="res://assets/animations/sigrika/sigrika_animations.res" id="4_sigrika_anims"]
+[ext_resource type="AnimationNodeStateMachine" path="res://resources/sigrika_state_machine.tres" id="5_anim_sm"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
 radius = 0.35
@@ -31,7 +32,12 @@ root_node = NodePath("../ModelPivot/Untitled_sigrika/Sigrika/Sigrika_arm")
 libraries = {
 &"": ExtResource("4_sigrika_anims")
 }
-autoplay = &"idle"
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+root_node = NodePath("../ModelPivot/Untitled_sigrika/Sigrika/Sigrika_arm")
+tree_root = ExtResource("5_anim_sm")
+anim_player = NodePath("../AnimationPlayer")
+active = true
 
 [node name="CameraArm" type="SpringArm3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.965926, 0.258819, 0, -0.258819, 0.965926, 0, 1.45, 0)

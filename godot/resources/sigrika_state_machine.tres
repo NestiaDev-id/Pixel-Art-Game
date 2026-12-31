@@ -1,0 +1,49 @@
+[gd_resource type="AnimationNodeStateMachine" format=3]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ss2m8"]
+animation = &"jump"
+use_custom_timeline = true
+timeline_length = 1.05
+stretch_time_scale = false
+start_offset = 0.68
+loop_mode = 0
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow5pb"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0kimd"]
+animation = &"walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ndc7i"]
+animation = &"run"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_4ijuv"]
+min_space = 0.0
+max_space = 6.0
+value_label = "speed"
+blend_point_0/node = SubResource("AnimationNodeAnimation_ow5pb")
+blend_point_0/pos = 0.0
+blend_point_0/name = &"0"
+blend_point_1/node = SubResource("AnimationNodeAnimation_0kimd")
+blend_point_1/pos = 3.0
+blend_point_1/name = &"1"
+blend_point_2/node = SubResource("AnimationNodeAnimation_ndc7i")
+blend_point_2/pos = 6.0
+blend_point_2/name = &"2"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_uy03h"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_m876u"]
+xfade_time = 0.12
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2dbml"]
+xfade_time = 0.16
+reset = false
+
+[resource]
+states/Jump/node = SubResource("AnimationNodeAnimation_ss2m8")
+states/Jump/position = Vector2(520, 100)
+states/Locomotion/node = SubResource("AnimationNodeBlendSpace1D_4ijuv")
+states/Locomotion/position = Vector2(260, 100)
+transitions = ["Start", "Locomotion", SubResource("AnimationNodeStateMachineTransition_uy03h"), "Locomotion", "Jump", SubResource("AnimationNodeStateMachineTransition_m876u"), "Jump", "Locomotion", SubResource("AnimationNodeStateMachineTransition_2dbml")]
