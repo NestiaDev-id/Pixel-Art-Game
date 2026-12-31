@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://bpl0player001"]
 
-[ext_resource type="Script" uid="uid://c7xpy3r0player" path="res://scripts/player/player_controller.gd" id="1_controller"]
-[ext_resource type="Script" uid="uid://d8yqz4s0camera" path="res://scripts/player/camera_controller.gd" id="2_camera"]
+[ext_resource type="Script" uid="uid://b3olxf3o1ranl" path="res://scripts/player/player_controller.gd" id="1_controller"]
+[ext_resource type="Script" uid="uid://cuk4xr4pryd48" path="res://scripts/player/camera_controller.gd" id="2_camera"]
 [ext_resource type="PackedScene" uid="uid://tkh2lsx7hk8n" path="res://assets/models/Untitled_sigrika.glb" id="3_sigrika"]
 [ext_resource type="AnimationLibrary" path="res://assets/animations/sigrika/sigrika_animations.res" id="4_sigrika_anims"]
 [ext_resource type="AnimationNodeStateMachine" path="res://resources/sigrika_state_machine.tres" id="5_anim_sm"]

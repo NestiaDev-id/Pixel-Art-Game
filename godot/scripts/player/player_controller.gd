@@ -1,5 +1,7 @@
 extends CharacterBody3D
 
+const FootIKModifierScript = preload("res://scripts/player/foot_ik_modifier.gd")
+
 @export_group("Movement")
 @export var walk_speed: float = 3.0
 @export var run_speed: float = 6.0
@@ -21,12 +23,23 @@ extends CharacterBody3D
 @export var step_down_max_distance: float = 0.35
 @export var stair_smooth_speed: float = 16.0
 
+@export_group("Foot IK")
+@export var enable_foot_ik: bool = true
+@export var foot_ray_up_offset: float = 0.45
+@export var foot_ray_down_distance: float = 0.65
+@export var max_pelvis_drop: float = 0.35
+@export var foot_height_offset: float = 0.118
+@export var ik_blend_speed: float = 14.0
+@export var align_foot_to_normal: bool = true
+@export var max_foot_tilt_deg: float = 25.0
+
 # Node references
 @onready var model_pivot: Node3D = $ModelPivot
 @onready var collision_shape: CollisionShape3D = $CollisionShape3D
 @onready var camera_arm: SpringArm3D = get_node_or_null("CameraArm")
 @onready var animation_player: AnimationPlayer = get_node_or_null("AnimationPlayer")
 @onready var animation_tree: AnimationTree = get_node_or_null("AnimationTree")
+@onready var skeleton: Skeleton3D = get_node_or_null("ModelPivot/Untitled_sigrika/Sigrika/Sigrika_arm/GeneralSkeleton")
 
 # Physics & animation state
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
@@ -41,6 +54,8 @@ var _snapped_to_stairs_last_frame: bool = false
 var _stair_smooth_y: float = 0.0
 var _camera_base_y: float = 1.45
 var _model_base_y: float = 0.0
+var _foot_ik: SkeletonModifier3D = null
+var _exclude_rids: Array[RID] = []
 
 func _ready() -> void:
 	# Konfigurasi floor snapping aman untuk lantai datar & tanjakan landai
@@ -60,6 +75,33 @@ func _ready() -> void:
 	if animation_tree:
 		animation_tree.active = true
 		_state_playback = animation_tree.get(&"parameters/playback") as AnimationNodeStateMachinePlayback
+
+	_exclude_rids = [get_rid()]
+	_setup_foot_ik()
+
+
+func _setup_foot_ik() -> void:
+	if skeleton == null:
+		return
+	_foot_ik = skeleton.get_node_or_null("FootIKModifier3D") as SkeletonModifier3D
+	if _foot_ik == null:
+		_foot_ik = FootIKModifierScript.new()
+		_foot_ik.name = "FootIKModifier3D"
+		skeleton.add_child(_foot_ik)
+	_sync_foot_ik_settings()
+
+
+func _sync_foot_ik_settings() -> void:
+	if _foot_ik == null:
+		return
+	_foot_ik.enable_foot_ik = enable_foot_ik
+	_foot_ik.foot_ray_up_offset = foot_ray_up_offset
+	_foot_ik.foot_ray_down_distance = foot_ray_down_distance
+	_foot_ik.max_pelvis_drop = max_pelvis_drop
+	_foot_ik.foot_height_offset = foot_height_offset
+	_foot_ik.ik_blend_speed = ik_blend_speed
+	_foot_ik.align_foot_to_normal = align_foot_to_normal
+	_foot_ik.max_foot_tilt_deg = max_foot_tilt_deg
 
 func _process(delta: float) -> void:
 	_decay_stair_smooth_offset(delta)
@@ -113,13 +155,17 @@ func _physics_process(delta: float) -> void:
 		var cam_basis := cam.global_transform.basis
 		var forward := -cam_basis.z
 		forward.y = 0.0
-		forward = forward.normalized()
+		forward = forward.normalized() if forward.length_squared() > 1e-6 else Vector3.FORWARD
 		var right := cam_basis.x
 		right.y = 0.0
-		right = right.normalized()
-		direction = (forward * -input_dir.y + right * input_dir.x).normalized()
+		right = right.normalized() if right.length_squared() > 1e-6 else Vector3.RIGHT
+		direction = (forward * -input_dir.y + right * input_dir.x)
+		if direction.length_squared() > 1e-6:
+			direction = direction.normalized()
 	else:
-		direction = Vector3(input_dir.x, 0.0, input_dir.y).normalized()
+		direction = Vector3(input_dir.x, 0.0, input_dir.y)
+		if direction.length_squared() > 1e-6:
+			direction = direction.normalized()
 
 	# 5. Akselerasi / deselerasi horizontal halus (ground vs air)
 	if direction.length_squared() > 0.001:
@@ -155,13 +201,23 @@ func _physics_process(delta: float) -> void:
 	_update_animation_tree(jumped_this_frame)
 
 	# 8. Simpan posisi aman saat menapak & safety net anti jatuh ke void
+	var grounded_now := (is_on_floor() or _snapped_to_stairs_last_frame) and not jumped_this_frame
 	if is_on_floor() or _snapped_to_stairs_last_frame:
 		_last_safe_position = global_position
 	elif global_position.y < fall_reset_y:
 		velocity = Vector3.ZERO
 		_stair_smooth_y = 0.0
+		_apply_stair_smooth_offset()
 		_snapped_to_stairs_last_frame = false
+		grounded_now = false
+		if _foot_ik:
+			_foot_ik.reset_state()
 		global_position = _last_safe_position + Vector3(0.0, 0.25, 0.0)
+
+	# 9. Probe raycast kaki untuk Foot IK & pelvis grounding
+	if _foot_ik:
+		_sync_foot_ik_settings()
+		_foot_ik.update_ground_probes(grounded_now, collision_mask, _exclude_rids)
 
 func _run_body_test_motion(from: Transform3D, motion: Vector3, result: PhysicsTestMotionResult3D = null) -> bool:
 	if result == null:
@@ -174,7 +230,9 @@ func _run_body_test_motion(from: Transform3D, motion: Vector3, result: PhysicsTe
 	return PhysicsServer3D.body_test_motion(get_rid(), params, result)
 
 func _is_surface_too_steep(normal: Vector3) -> bool:
-	return normal.angle_to(Vector3.UP) > floor_max_angle
+	if normal.length_squared() < 1e-6:
+		return true
+	return normal.normalized().angle_to(Vector3.UP) > floor_max_angle
 
 func _snap_up_stairs_check(delta: float) -> bool:
 	if not enable_stair_stepping:
@@ -191,6 +249,8 @@ func _snap_up_stairs_check(delta: float) -> bool:
 	# Hanya jalankan probe tangga jika gerak horizontal benar-benar terhambat dinding/riser
 	var horiz_res := PhysicsTestMotionResult3D.new()
 	if not _run_body_test_motion(global_transform, horiz_motion, horiz_res):
+		return false
+	if horiz_res.get_collision_count() == 0:
 		return false
 	if not _is_surface_too_steep(horiz_res.get_collision_normal(0)):
 		return false
@@ -219,13 +279,15 @@ func _snap_up_stairs_check(delta: float) -> bool:
 
 	# Batasi jarak maju agar tidak melompat lebih jauh dari kecepatan frame aktual
 	var actual_horiz := fwd_travel
-	if actual_horiz.length() > horiz_motion.length():
+	if actual_horiz.length() > horiz_motion.length() and actual_horiz.length_squared() > 1e-8:
 		actual_horiz = actual_horiz.normalized() * horiz_motion.length()
 	var forward_xform := lifted_xform.translated(Vector3(actual_horiz.x, 0.0, actual_horiz.z))
 
 	# 3. Uji turun ke permukaan pijakan (tread) dan verifikasi normal + tinggi anak tangga sejati
 	var down_res := PhysicsTestMotionResult3D.new()
 	if not _run_body_test_motion(forward_xform, Vector3(0.0, -(clearance_up + 0.05), 0.0), down_res):
+		return false
+	if down_res.get_collision_count() == 0:
 		return false
 
 	var landing_pos := forward_xform.origin + down_res.get_travel()
@@ -237,11 +299,12 @@ func _snap_up_stairs_check(delta: float) -> bool:
 	var tread_normal := down_res.get_collision_normal(0)
 	var horiz_dir := Vector3(horiz_motion.x, 0.0, horiz_motion.z).normalized()
 	var contact_pt := down_res.get_collision_point(0)
-	var space_state := get_world_3d().direct_space_state
+	var world_3d := get_world_3d()
+	var space_state := world_3d.direct_space_state if world_3d else null
 	if space_state:
 		var ray_origin := Vector3(contact_pt.x, global_position.y + max_step_height + 0.05, contact_pt.z) + horiz_dir * 0.025
 		var ray_end := Vector3(ray_origin.x, global_position.y - 0.05, ray_origin.z)
-		var ray_query := PhysicsRayQueryParameters3D.create(ray_origin, ray_end, collision_mask, [get_rid()])
+		var ray_query := PhysicsRayQueryParameters3D.create(ray_origin, ray_end, collision_mask, _exclude_rids)
 		var ray_hit := space_state.intersect_ray(ray_query)
 		if ray_hit.is_empty():
 			return false
@@ -264,15 +327,16 @@ func _snap_down_to_stairs_check() -> void:
 	var did_snap := false
 	if enable_stair_stepping and not is_on_floor() and velocity.y <= 0.0 and (_was_on_floor_last_frame or _snapped_to_stairs_last_frame):
 		var down_res := PhysicsTestMotionResult3D.new()
-		if _run_body_test_motion(global_transform, Vector3(0.0, -step_down_max_distance, 0.0), down_res):
+		if _run_body_test_motion(global_transform, Vector3(0.0, -step_down_max_distance, 0.0), down_res) and down_res.get_collision_count() > 0:
 			var walkable := not _is_surface_too_steep(down_res.get_collision_normal(0))
 			if not walkable:
 				# Verifikasi normal tread sejati di bawah kapsul (menghindari false-steep dari tepi anak tangga)
-				var space_state := get_world_3d().direct_space_state
+				var world_3d := get_world_3d()
+				var space_state := world_3d.direct_space_state if world_3d else null
 				if space_state:
 					var ray_from := global_position + Vector3(0.0, 0.15, 0.0)
 					var ray_to := global_position + Vector3(0.0, -(step_down_max_distance + 0.10), 0.0)
-					var ray_query := PhysicsRayQueryParameters3D.create(ray_from, ray_to, collision_mask, [get_rid()])
+					var ray_query := PhysicsRayQueryParameters3D.create(ray_from, ray_to, collision_mask, _exclude_rids)
 					var ray_hit := space_state.intersect_ray(ray_query)
 					if not ray_hit.is_empty() and not _is_surface_too_steep(ray_hit.normal):
 						walkable = true
