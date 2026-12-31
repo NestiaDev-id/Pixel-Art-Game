@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://boch888khbtum" path="res://assets/environment/School/Untitled_school.glb" id="1_school"]
 [ext_resource type="PackedScene" uid="uid://bpl0player001" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" uid="uid://b00hudoverlay01" path="res://scenes/ui/hud.tscn" id="3_hud"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_o5qli"]
 data = PackedVector3Array(1.15, 2.3295999, -1.15, -1.15, 2.3295999, 1.15, -1.15, 2.3295999, -1.15, -1.15, 2.3295999, 1.15, 1.15, 2.3295999, -1.15, 1.15, 2.3295999, 1.15)
@@ -264,8 +265,8 @@ data = PackedVector3Array(-113.230896, 4.9403996, -89.8935, -78.8128, 4.9403996,
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
 sky_top_color = Color(0.35, 0.55, 0.85, 1)
 sky_horizon_color = Color(0.75, 0.82, 0.9, 1)
-ground_bottom_color = Color(0.2, 0.22, 0.25, 1)
-ground_horizon_color = Color(0.7, 0.78, 0.85, 1)
+ground_bottom_color = Color(0.52, 0.48, 0.46, 1)
+ground_horizon_color = Color(0.82, 0.8, 0.82, 1)
 
 [sub_resource type="Sky" id="Sky_env"]
 sky_material = SubResource("ProceduralSkyMaterial_sky")
@@ -274,19 +275,21 @@ sky_material = SubResource("ProceduralSkyMaterial_sky")
 background_mode = 2
 sky = SubResource("Sky_env")
 ambient_light_source = 3
-ambient_light_color = Color(0.75, 0.82, 0.92, 1)
-ambient_light_sky_contribution = 0.5
-ambient_light_energy = 0.8
-tonemap_mode = 2
-tonemap_exposure = 1.05
-tonemap_white = 1.1
+ambient_light_color = Color(0.82, 0.84, 0.93, 1)
+ambient_light_sky_contribution = 0.55
+ambient_light_energy = 0.88
+tonemap_mode = 3
+tonemap_exposure = 0.95
+tonemap_white = 6.0
 ssao_enabled = true
 ssao_radius = 1.5
-ssao_intensity = 1.5
+ssao_intensity = 2.0
+ssao_power = 1.5
+ssao_detail = 0.5
 ssil_enabled = true
 glow_enabled = true
-glow_intensity = 0.25
-glow_bloom = 0.08
+glow_intensity = 0.2
+glow_bloom = 0.03
 fog_enabled = true
 fog_light_color = Color(0.72, 0.8, 0.9, 1)
 fog_light_energy = 0.8
@@ -833,7 +836,7 @@ shape = SubResource("ConcavePolygonShape3D_vtx2l")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" unique_id=536306799]
 transform = Transform3D(0.819152, -0.40558, 0.40558, 0, 0.707107, 0.707107, -0.573576, -0.579228, 0.579228, 0, 50, 0)
-light_color = Color(1, 0.96, 0.88, 1)
+light_color = Color(1, 0.957, 0.875, 1)
 light_energy = 1.25
 shadow_enabled = true
 directional_shadow_split_1 = 0.05
@@ -878,5 +881,8 @@ mesh = SubResource("SphereMesh_test_ball")
 
 [node name="Player" parent="." unique_id=1064813482 instance=ExtResource("2_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.209606, -0.3952551, -69.420265)
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+player_path = NodePath("../Player")
 
 [editable path="Environment/Untitled_school"]
