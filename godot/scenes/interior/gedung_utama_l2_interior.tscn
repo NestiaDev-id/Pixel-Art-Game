@@ -1,4 +1,4 @@
-[gd_scene load_steps=197 format=3]
+[gd_scene load_steps=297 format=3]
 
 [ext_resource type="Material" path="res://assets/props_3d/gedung_utama_l2/materials/wood_oak_warm.tres" id="mat_wood_oak_warm"]
 [ext_resource type="Material" path="res://assets/props_3d/gedung_utama_l2/materials/wood_walnut_dark.tres" id="mat_wood_walnut_dark"]
@@ -643,6 +643,183 @@ rings = 8
 [sub_resource type="BoxShape3D" id="BoxShape_0p66_1p62_0p66"]
 size = Vector3(0.66, 1.62, 0.66)
 
+[sub_resource type="BoxMesh" id="BoxMesh_0p72_0p07_6p4"]
+size = Vector3(0.72, 0.07, 6.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p08_0p1_6p3"]
+size = Vector3(0.08, 0.1, 6.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p78_1p02_6p44"]
+size = Vector3(0.78, 1.02, 6.44)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p72_0p07_5p2"]
+size = Vector3(0.72, 0.07, 5.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p08_0p1_5p1"]
+size = Vector3(0.08, 0.1, 5.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p78_1p02_5p24"]
+size = Vector3(0.78, 1.02, 5.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p16_1p42_6p2"]
+size = Vector3(0.16, 1.42, 6.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p22_0p06_6p26"]
+size = Vector3(0.22, 0.06, 6.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4p6_1p42_0p16"]
+size = Vector3(4.6, 1.42, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4p66_0p06_0p22"]
+size = Vector3(4.66, 0.06, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p24_1p48_6p28"]
+size = Vector3(0.24, 1.48, 6.28)
+
+[sub_resource type="BoxShape3D" id="BoxShape_4p68_1p48_0p24"]
+size = Vector3(4.68, 1.48, 0.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p75_0p36_0p56"]
+size = Vector3(1.75, 0.36, 0.56)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p72_0p1_0p54"]
+size = Vector3(1.72, 0.1, 0.54)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p72_0p52_0p12"]
+size = Vector3(1.72, 0.52, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p56_0p06_0p88"]
+size = Vector3(1.56, 0.06, 0.88)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p18_0p72_0p48"]
+size = Vector3(0.18, 0.72, 0.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p62_0p04_0p62"]
+size = Vector3(0.62, 0.04, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p24_0p03_0p32"]
+size = Vector3(0.24, 0.03, 0.32)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p6_0p78_0p92"]
+size = Vector3(1.6, 0.78, 0.92)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p78_0p96_0p6"]
+size = Vector3(1.78, 0.96, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5p2_0p02_7p4"]
+size = Vector3(5.2, 0.02, 7.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p2_0p06_0p38"]
+size = Vector3(2.2, 0.06, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p2_0p08_0p38"]
+size = Vector3(2.2, 0.08, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p06_1p04_0p38"]
+size = Vector3(0.06, 1.04, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p05_0p96_0p36"]
+size = Vector3(0.05, 0.96, 0.36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p1_0p04_0p36"]
+size = Vector3(2.1, 0.04, 0.36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p14_0p98_0p03"]
+size = Vector3(2.14, 0.98, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p3_0p24_0p22"]
+size = Vector3(0.3, 0.24, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p28_0p25_0p22"]
+size = Vector3(0.28, 0.25, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape_2p24_1p08_0p42"]
+size = Vector3(2.24, 1.08, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p52_0p24_0p72"]
+size = Vector3(1.52, 0.24, 0.72)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p54_0p48_0p18"]
+size = Vector3(1.54, 0.48, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p68_0p08_0p76"]
+size = Vector3(1.68, 0.08, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p72_0p88_0p82"]
+size = Vector3(1.72, 0.88, 0.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p7_0p24_0p72"]
+size = Vector3(0.7, 0.24, 0.72)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p72_0p48_0p18"]
+size = Vector3(0.72, 0.48, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p86_0p08_0p76"]
+size = Vector3(0.86, 0.08, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p9_0p88_0p82"]
+size = Vector3(0.9, 0.88, 0.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p28_0p06_0p84"]
+size = Vector3(1.28, 0.06, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p32_0p46_0p88"]
+size = Vector3(1.32, 0.46, 0.88)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p9_0p06_0p9"]
+size = Vector3(0.9, 0.06, 0.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p44_0p4_0p44"]
+size = Vector3(0.44, 0.4, 0.44)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p94_0p46_0p94"]
+size = Vector3(0.94, 0.46, 0.94)
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p264_0p198_0p55_16"]
+top_radius = 0.264
+bottom_radius = 0.198
+height = 0.55
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p242_0p242_0p044_16"]
+top_radius = 0.242
+bottom_radius = 0.242
+height = 0.044
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p0275_0p0385_0p605_16"]
+top_radius = 0.0275
+bottom_radius = 0.0385
+height = 0.605
+radial_segments = 16
+
+[sub_resource type="SphereMesh" id="SphMesh_0p396_0p572"]
+radius = 0.396
+height = 0.572
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="SphMesh_0p286_0p374"]
+radius = 0.286
+height = 0.374
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="SphMesh_0p275_0p352"]
+radius = 0.275
+height = 0.352
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="SphMesh_0p242_0p308"]
+radius = 0.242
+height = 0.308
+radial_segments = 12
+rings = 8
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p605_1p485_0p605"]
+size = Vector3(0.605, 1.485, 0.605)
+
 [sub_resource type="BoxMesh" id="BoxMesh_2p4_0p07_1p16"]
 size = Vector3(2.4, 0.07, 1.16)
 
@@ -684,6 +861,174 @@ size = Vector3(0.24, 0.03, 0.12)
 
 [sub_resource type="BoxShape3D" id="BoxShape_1p42_0p9_0p5"]
 size = Vector3(1.42, 0.9, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p86_0p1_0p54"]
+size = Vector3(0.86, 0.1, 0.54)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p68_1p88_0p22"]
+size = Vector3(0.68, 1.88, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p72_1p92_0p1"]
+size = Vector3(0.72, 1.92, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p56_1p04_0p02"]
+size = Vector3(0.56, 1.04, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape_0p88_1p98_0p56"]
+size = Vector3(0.88, 1.98, 0.56)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p28_0p14_0p82"]
+size = Vector3(2.28, 0.14, 0.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p36_0p58_0p88"]
+size = Vector3(2.36, 0.58, 0.88)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p42_0p06_0p94"]
+size = Vector3(2.42, 0.06, 0.94)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p06_1p62_0p06"]
+size = Vector3(0.06, 1.62, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p44_0p1_0p94"]
+size = Vector3(2.44, 0.1, 0.94)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p22_0p04_0p24"]
+size = Vector3(2.22, 0.04, 0.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p24_1p56_0p025"]
+size = Vector3(2.24, 1.56, 0.025)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p025_1p56_0p8"]
+size = Vector3(0.025, 1.56, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2p08_0p86_0p03"]
+size = Vector3(2.08, 0.86, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p58_0p68_0p04"]
+size = Vector3(0.58, 0.68, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p78_0p04_0p54"]
+size = Vector3(0.78, 0.04, 0.54)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p34_0p24_0p28"]
+size = Vector3(0.34, 0.24, 0.28)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p22_0p34_0p2"]
+size = Vector3(0.22, 0.34, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p42_0p2_0p26"]
+size = Vector3(0.42, 0.2, 0.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p46_0p04_0p3"]
+size = Vector3(0.46, 0.04, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape_2p46_2p46_0p98"]
+size = Vector3(2.46, 2.46, 0.98)
+
+[sub_resource type="CylinderMesh" id="CylMesh_1p38_1p38_0p14_24"]
+top_radius = 1.38
+bottom_radius = 1.38
+height = 0.14
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="CylMesh_1p48_1p44_0p26_24"]
+top_radius = 1.48
+bottom_radius = 1.44
+height = 0.26
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="CylMesh_1p54_1p52_0p07_24"]
+top_radius = 1.54
+bottom_radius = 1.52
+height = 0.07
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p92_0p96_0p46_24"]
+top_radius = 0.92
+bottom_radius = 0.96
+height = 0.46
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p96_0p96_0p06_24"]
+top_radius = 0.96
+bottom_radius = 0.96
+height = 0.06
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="CylMesh_0p88_0p88_0p04_20"]
+top_radius = 0.88
+bottom_radius = 0.88
+height = 0.04
+radial_segments = 20
+
+[sub_resource type="SphereMesh" id="SphMesh_0p28_0p36"]
+radius = 0.28
+height = 0.36
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="SphMesh_0p23_0p3"]
+radius = 0.23
+height = 0.3
+radial_segments = 12
+rings = 8
+
+[sub_resource type="BoxShape3D" id="BoxShape_3p1_0p96_3p1"]
+size = Vector3(3.1, 0.96, 3.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p12_1p96_0p78"]
+size = Vector3(1.12, 1.96, 0.78)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p16_2_0p66"]
+size = Vector3(1.16, 2, 0.66)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p78_1p18_0p03"]
+size = Vector3(0.78, 1.18, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p74_1p14_0p03"]
+size = Vector3(0.74, 1.14, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p72_0p08_0p14"]
+size = Vector3(0.72, 0.08, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p2_0p42_0p04"]
+size = Vector3(0.2, 0.42, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p16_0p14_0p02"]
+size = Vector3(0.16, 0.14, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p78_0p28_0p06"]
+size = Vector3(0.78, 0.28, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p18_2p02_0p82"]
+size = Vector3(1.18, 2.02, 0.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p44_0p82_0p44"]
+size = Vector3(0.44, 0.82, 0.44)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p46_0p12_0p46"]
+size = Vector3(0.46, 0.12, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape_1p46_0p94_0p5"]
+size = Vector3(1.46, 0.94, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p42_0p96_0p06"]
+size = Vector3(1.42, 0.96, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p3_0p84_0p03"]
+size = Vector3(1.3, 0.84, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p34_0p36_0p015"]
+size = Vector3(0.34, 0.36, 0.015)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p38_0p32_0p015"]
+size = Vector3(0.38, 0.32, 0.015)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p32_0p34_0p015"]
+size = Vector3(0.32, 0.34, 0.015)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0p42_0p28_0p015"]
+size = Vector3(0.42, 0.28, 0.015)
 
 [node name="GedungUtamaL2Interior" type="Node3D"]
 
@@ -795,7 +1140,7 @@ mesh = SubResource("BoxMesh_1_0p05_0p05")
 material_override = ExtResource("mat_wood_walnut_dark")
 
 [node name="MejaLayanan_ReceptionDesk" type="Node3D" parent="CenterWall_AdminWing"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.35)
 
 [node name="FrontCenter" type="MeshInstance3D" parent="CenterWall_AdminWing/MejaLayanan_ReceptionDesk"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.45)
@@ -889,7 +1234,7 @@ mesh = SubResource("BoxMesh_0p3_0p22_0p06")
 material_override = ExtResource("mat_paper_offwhite")
 
 [node name="StaffChair1" type="Node3D" parent="CenterWall_AdminWing/MejaLayanan_ReceptionDesk"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0, 0.82)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0, 0.68)
 
 [node name="Seat" type="MeshInstance3D" parent="CenterWall_AdminWing/MejaLayanan_ReceptionDesk/StaffChair1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
@@ -930,7 +1275,7 @@ collision_mask = 0
 shape = SubResource("BoxShape_0p48_0p86_0p48")
 
 [node name="StaffChair2" type="Node3D" parent="CenterWall_AdminWing/MejaLayanan_ReceptionDesk"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0, 0.82)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0, 0.68)
 
 [node name="Seat" type="MeshInstance3D" parent="CenterWall_AdminWing/MejaLayanan_ReceptionDesk/StaffChair2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
@@ -1773,7 +2118,7 @@ collision_mask = 0
 shape = SubResource("BoxShape_2p5_1_0p68")
 
 [node name="CentralHall_MaketKampus3D" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.4)
 
 [node name="PlinthBase" type="MeshInstance3D" parent="CentralHall_MaketKampus3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
@@ -2776,6 +3121,2131 @@ collision_mask = 0
 [node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LoungePlant3/Col_Body"]
 shape = SubResource("BoxShape_0p6325_1p5525_0p6325")
 
+[node name="LaptopStudyBar_Mid" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 0, -15.5)
+
+[node name="BarCounterTop" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, 0)
+mesh = SubResource("BoxMesh_0p72_0p07_6p4")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BarOutletStrip" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 1.01, 0)
+mesh = SubResource("BoxMesh_0p08_0p1_6p3")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BarLeg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 3.072)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, -3.072)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stool0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -2.6)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool0/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, -2.6)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -0.8667)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool1/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, -0.8667)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 0.8667)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool2/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 0.8667)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool3" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 2.6)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Stool3/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop3" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 2.6)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BarCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_Mid/BarCol_Body"]
+shape = SubResource("BoxShape_0p78_1p02_6p44")
+
+[node name="LaptopStudyBar_North" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 0, -24.5)
+
+[node name="BarCounterTop" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, 0)
+mesh = SubResource("BoxMesh_0p72_0p07_6p4")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BarOutletStrip" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 1.01, 0)
+mesh = SubResource("BoxMesh_0p08_0p1_6p3")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BarLeg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 3.072)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, -3.072)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stool0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -2.6)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool0/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, -2.6)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -0.8667)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool1/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, -0.8667)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 0.8667)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool2/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 0.8667)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool3" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 2.6)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Stool3/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop3" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 2.6)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/Laptop3"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BarCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_North"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_North/BarCol_Body"]
+shape = SubResource("BoxShape_0p78_1p02_6p44")
+
+[node name="LaptopStudyBar_FarNorth" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 0, -33)
+
+[node name="BarCounterTop" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, 0)
+mesh = SubResource("BoxMesh_0p72_0p07_5p2")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BarOutletStrip" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 1.01, 0)
+mesh = SubResource("BoxMesh_0p08_0p1_5p1")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BarLeg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 2.496)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BarLeg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, -2.496)
+mesh = SubResource("BoxMesh_0p64_0p92_0p08")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stool0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, -2)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool0/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop0" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, -2)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop0"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 0)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool1/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop1" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 0)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="Stool2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0, 2)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+mesh = SubResource("CylMesh_0p18_0p17_0p05_16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, 0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.32, -0.11)
+mesh = SubResource("CylMesh_0p02_0p02_0p64_8")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FootRing" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2048, 0)
+mesh = SubResource("CylMesh_0p14_0p14_0p02_12")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Stool2/Col_Body"]
+shape = SubResource("BoxShape_0p38_0p68_0p38")
+
+[node name="Laptop2" type="Node3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.04, 0.975, 2)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/Laptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BarCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/LaptopStudyBar_FarNorth/BarCol_Body"]
+shape = SubResource("BoxShape_0p78_1p02_5p24")
+
+[node name="BilikDiskusiKelompok_StudyBooths" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2, 0, -19.2)
+
+[node name="CenterSpineWall" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, 0)
+mesh = SubResource("BoxMesh_0p16_1p42_6p2")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="CenterSpineCap" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.44, 0)
+mesh = SubResource("BoxMesh_0p22_0p06_6p26")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="CrossDivider" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, 0)
+mesh = SubResource("BoxMesh_4p6_1p42_0p16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="CrossDividerCap" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.44, 0)
+mesh = SubResource("BoxMesh_4p66_0p06_0p22")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="OuterEndWallN" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, -3.02)
+mesh = SubResource("BoxMesh_4p6_1p42_0p16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="OuterEndCapN" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.44, -3.02)
+mesh = SubResource("BoxMesh_4p66_0p06_0p22")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="OuterEndWallS" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, 3.02)
+mesh = SubResource("BoxMesh_4p6_1p42_0p16")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="OuterEndCapS" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.44, 3.02)
+mesh = SubResource("BoxMesh_4p66_0p06_0p22")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BoothSpineCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/BoothSpineCol_Body"]
+shape = SubResource("BoxShape_0p24_1p48_6p28")
+
+[node name="BoothDivCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/BoothDivCol_Body"]
+shape = SubResource("BoxShape_4p68_1p48_0p24")
+
+[node name="BoothWallNCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, -3.02)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/BoothWallNCol_Body"]
+shape = SubResource("BoxShape_4p68_1p48_0p24")
+
+[node name="BoothWallSCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 3.02)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/BoothWallSCol_Body"]
+shape = SubResource("BoxShape_4p68_1p48_0p24")
+
+[node name="Booth_SE" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 1.51)
+
+[node name="BenchN_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchN_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, -1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchN_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, -1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchS_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="TableTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+mesh = SubResource("BoxMesh_1p56_0p06_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="TablePedestal" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+mesh = SubResource("BoxMesh_0p18_0p72_0p48")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="TableBase" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+mesh = SubResource("BoxMesh_0p62_0p04_0p62")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BoothLaptop1" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.77, -0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothLaptop2" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.32, 0.77, 0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothBook" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(0.9781, 0, 0.2079, 0, 1, 0, -0.2079, 0, 0.9781, -0.35, 0.785, -0.2)
+mesh = SubResource("BoxMesh_0p24_0p03_0p32")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="TableCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/TableCol_Body"]
+shape = SubResource("BoxShape_1p6_0p78_0p92")
+
+[node name="BenchNCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BenchNCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="BenchSCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SE/BenchSCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="Booth_SW" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0, 1.51)
+
+[node name="BenchN_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchN_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, -1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchN_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, -1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchS_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="TableTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+mesh = SubResource("BoxMesh_1p56_0p06_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="TablePedestal" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+mesh = SubResource("BoxMesh_0p18_0p72_0p48")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="TableBase" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+mesh = SubResource("BoxMesh_0p62_0p04_0p62")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BoothLaptop1" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.77, -0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothLaptop2" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.32, 0.77, 0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothBook" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(0.9781, 0, 0.2079, 0, 1, 0, -0.2079, 0, 0.9781, -0.35, 0.785, -0.2)
+mesh = SubResource("BoxMesh_0p24_0p03_0p32")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="TableCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/TableCol_Body"]
+shape = SubResource("BoxShape_1p6_0p78_0p92")
+
+[node name="BenchNCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BenchNCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="BenchSCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_SW/BenchSCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="Booth_NE" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, -1.51)
+
+[node name="BenchN_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchN_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, -1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchN_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, -1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchS_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="TableTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+mesh = SubResource("BoxMesh_1p56_0p06_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="TablePedestal" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+mesh = SubResource("BoxMesh_0p18_0p72_0p48")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="TableBase" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+mesh = SubResource("BoxMesh_0p62_0p04_0p62")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BoothLaptop1" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.77, -0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothLaptop2" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.32, 0.77, 0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothBook" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(0.9781, 0, 0.2079, 0, 1, 0, -0.2079, 0, 0.9781, -0.35, 0.785, -0.2)
+mesh = SubResource("BoxMesh_0p24_0p03_0p32")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="TableCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/TableCol_Body"]
+shape = SubResource("BoxShape_1p6_0p78_0p92")
+
+[node name="BenchNCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BenchNCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="BenchSCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NE/BenchSCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="Booth_NW" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0, -1.51)
+
+[node name="BenchN_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchN_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, -1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchN_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, -1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 1.12)
+mesh = SubResource("BoxMesh_1p75_0p36_0p56")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchS_Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 1.12)
+mesh = SubResource("BoxMesh_1p72_0p1_0p54")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BenchS_Back" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 1.34)
+mesh = SubResource("BoxMesh_1p72_0p52_0p12")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="TableTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0)
+mesh = SubResource("BoxMesh_1p56_0p06_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="TablePedestal" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+mesh = SubResource("BoxMesh_0p18_0p72_0p48")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="TableBase" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+mesh = SubResource("BoxMesh_0p62_0p04_0p62")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="BoothLaptop1" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.77, -0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop1"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothLaptop2" type="Node3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.32, 0.77, 0.18)
+
+[node name="Base" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+mesh = SubResource("BoxMesh_0p34_0p018_0p24")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Lid" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.135)
+mesh = SubResource("BoxMesh_0p34_0p22_0p014")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Screen" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BoothLaptop2"]
+transform = Transform3D(1, 0, 0, 0, 0.9511, 0.309, 0, -0.309, 0.9511, 0, 0.115, 0.127)
+mesh = SubResource("BoxMesh_0p31_0p19_0p006")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="BoothBook" type="MeshInstance3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(0.9781, 0, 0.2079, 0, 1, 0, -0.2079, 0, 0.9781, -0.35, 0.785, -0.2)
+mesh = SubResource("BoxMesh_0p24_0p03_0p32")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="TableCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/TableCol_Body"]
+shape = SubResource("BoxShape_1p6_0p78_0p92")
+
+[node name="BenchNCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BenchNCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="BenchSCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 1.12)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BilikDiskusiKelompok_StudyBooths/Booth_NW/BenchSCol_Body"]
+shape = SubResource("BoxShape_1p78_0p96_0p6")
+
+[node name="BoothPlantN" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.35, 0, -23)
+
+[node name="Pot" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2625, 0)
+mesh = SubResource("CylMesh_0p252_0p189_0p525_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="Soil" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5145, 0)
+mesh = SubResource("CylMesh_0p231_0p231_0p042_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stem1" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.756, 0)
+mesh = SubResource("CylMesh_0p0263_0p0368_0p5775_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FoliageCore" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1025, 0)
+mesh = SubResource("SphMesh_0p378_0p546")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageL" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.924, 0.147)
+mesh = SubResource("SphMesh_0p273_0p357")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageR" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.231, 0.987, -0.126)
+mesh = SubResource("SphMesh_0p2625_0p336")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042, 1.365, -0.063)
+mesh = SubResource("SphMesh_0p231_0p294")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BoothPlantN"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7088, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BoothPlantN/Col_Body"]
+shape = SubResource("BoxShape_0p5775_1p4175_0p5775")
+
+[node name="BoothPlantS" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.35, 0, -15.4)
+
+[node name="Pot" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2625, 0)
+mesh = SubResource("CylMesh_0p252_0p189_0p525_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="Soil" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5145, 0)
+mesh = SubResource("CylMesh_0p231_0p231_0p042_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stem1" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.756, 0)
+mesh = SubResource("CylMesh_0p0263_0p0368_0p5775_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FoliageCore" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1025, 0)
+mesh = SubResource("SphMesh_0p378_0p546")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageL" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.924, 0.147)
+mesh = SubResource("SphMesh_0p273_0p357")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageR" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.231, 0.987, -0.126)
+mesh = SubResource("SphMesh_0p2625_0p336")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageTop" type="MeshInstance3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042, 1.365, -0.063)
+mesh = SubResource("SphMesh_0p231_0p294")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/BoothPlantS"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7088, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/BoothPlantS/Col_Body"]
+shape = SubResource("BoxShape_0p5775_1p4175_0p5775")
+
+[node name="SudutBaca_ReadingCorner" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, -31.2)
+
+[node name="ReadingRug" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+mesh = SubResource("BoxMesh_5p2_0p02_7p4")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="RakBuku_East" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.15, 0, -0.4)
+
+[node name="FrameTop" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.04, 0)
+mesh = SubResource("BoxMesh_2p2_0p06_0p38")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="FrameBottom" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_2p2_0p08_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="SideL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07, 0.52, 0)
+mesh = SubResource("BoxMesh_0p06_1p04_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="SideR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07, 0.52, 0)
+mesh = SubResource("BoxMesh_0p06_1p04_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="MidDiv" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+mesh = SubResource("BoxMesh_0p05_0p96_0p36")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ShelfMid1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+mesh = SubResource("BoxMesh_2p1_0p04_0p36")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ShelfMid2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("BoxMesh_2p1_0p04_0p36")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BackPanel" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.17)
+mesh = SubResource("BoxMesh_2p14_0p98_0p03")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BooksLow_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksMid_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksTop_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksLow_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksMid_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksTop_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksLow_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksMid_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BooksTop_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksLow_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksMid_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksTop_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksLow_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BooksMid_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksTop_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ShelfCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_East/ShelfCol_Body"]
+shape = SubResource("BoxShape_2p24_1p08_0p42")
+
+[node name="RakBuku_West" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -2.25, 0, 1.55)
+
+[node name="FrameTop" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.04, 0)
+mesh = SubResource("BoxMesh_2p2_0p06_0p38")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="FrameBottom" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_2p2_0p08_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="SideL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07, 0.52, 0)
+mesh = SubResource("BoxMesh_0p06_1p04_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="SideR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07, 0.52, 0)
+mesh = SubResource("BoxMesh_0p06_1p04_0p38")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="MidDiv" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+mesh = SubResource("BoxMesh_0p05_0p96_0p36")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ShelfMid1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+mesh = SubResource("BoxMesh_2p1_0p04_0p36")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ShelfMid2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("BoxMesh_2p1_0p04_0p36")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BackPanel" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.17)
+mesh = SubResource("BoxMesh_2p14_0p98_0p03")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BooksLow_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksMid_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksTop_0" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksLow_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksMid_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksTop_1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksLow_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksMid_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BooksTop_2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BooksLow_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksMid_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BooksTop_3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BooksLow_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.2, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BooksMid_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.525, -0.02)
+mesh = SubResource("BoxMesh_0p28_0p25_0p22")
+material_override = ExtResource("mat_maket_track")
+
+[node name="BooksTop_4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.84, -0.02)
+mesh = SubResource("BoxMesh_0p3_0p24_0p22")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ShelfCol_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/RakBuku_West/ShelfCol_Body"]
+shape = SubResource("BoxShape_2p24_1p08_0p42")
+
+[node name="ReadSofa_N" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -3.1)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0.02)
+mesh = SubResource("BoxMesh_1p52_0p24_0p72")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="Back" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.3)
+mesh = SubResource("BoxMesh_1p54_0p48_0p18")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.785, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.785, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BaseFrame" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+mesh = SubResource("BoxMesh_1p68_0p08_0p76")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.76, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.76, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_N/Col_Body"]
+shape = SubResource("BoxShape_1p72_0p88_0p82")
+
+[node name="ReadSofa_E" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.25, 0, -1.4)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0.02)
+mesh = SubResource("BoxMesh_1p4_0p24_0p72")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="Back" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.3)
+mesh = SubResource("BoxMesh_1p42_0p48_0p18")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.725, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.725, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BaseFrame" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+mesh = SubResource("BoxMesh_1p56_0p08_0p76")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_E/Col_Body"]
+shape = SubResource("BoxShape_1p6_0p88_0p82")
+
+[node name="ReadChair_W" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -1.35, 0, -1.4)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0.02)
+mesh = SubResource("BoxMesh_0p7_0p24_0p72")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="Back" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.3)
+mesh = SubResource("BoxMesh_0p72_0p48_0p18")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.375, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.375, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BaseFrame" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+mesh = SubResource("BoxMesh_0p86_0p08_0p76")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_W/Col_Body"]
+shape = SubResource("BoxShape_0p9_0p88_0p82")
+
+[node name="ReadTable1Top" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0.42, -1.45)
+mesh = SubResource("BoxMesh_1p28_0p06_0p84")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ReadTable1Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 0.2, -1.08)
+mesh = SubResource("BoxMesh_0p06_0p4_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ReadTable1Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.2, -1.08)
+mesh = SubResource("BoxMesh_0p06_0p4_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ReadTable1Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 0.2, -1.82)
+mesh = SubResource("BoxMesh_0p06_0p4_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ReadTable1Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.2, -1.82)
+mesh = SubResource("BoxMesh_0p06_0p4_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ReadBook1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0.9659, 0, 0.2588, 0, 1, 0, -0.2588, 0, 0.9659, 0.14, 0.47, -1.42)
+mesh = SubResource("BoxMesh_0p26_0p04_0p2")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="ReadBook2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0.9848, 0, -0.1736, 0, 1, 0, 0.1736, 0, 0.9848, -0.22, 0.465, -1.52)
+mesh = SubResource("BoxMesh_0p24_0p03_0p18")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ReadMug1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0.495, -1.32)
+mesh = SubResource("CylMesh_0p045_0p04_0p09_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="ReadTable1Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0.23, -1.45)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadTable1Col_Body"]
+shape = SubResource("BoxShape_1p32_0p46_0p88")
+
+[node name="ReadSofa_S" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.85, 0, 1.9)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0.02)
+mesh = SubResource("BoxMesh_1p4_0p24_0p72")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="Back" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.3)
+mesh = SubResource("BoxMesh_1p42_0p48_0p18")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.725, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.725, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BaseFrame" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+mesh = SubResource("BoxMesh_1p56_0p08_0p76")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadSofa_S/Col_Body"]
+shape = SubResource("BoxShape_1p6_0p88_0p82")
+
+[node name="ReadChair_S2" type="Node3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0, 2.7)
+
+[node name="Seat" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0.02)
+mesh = SubResource("BoxMesh_0p7_0p24_0p72")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="Back" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.3)
+mesh = SubResource("BoxMesh_0p72_0p48_0p18")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmL" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.375, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="ArmR" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.375, 0.44, 0)
+mesh = SubResource("BoxMesh_0p11_0p42_0p76")
+material_override = ExtResource("mat_fabric_cream_lounge")
+
+[node name="BaseFrame" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+mesh = SubResource("BoxMesh_0p86_0p08_0p76")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg1" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg2" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.07, 0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Leg4" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.07, -0.3)
+mesh = SubResource("BoxMesh_0p05_0p14_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadChair_S2/Col_Body"]
+shape = SubResource("BoxShape_0p9_0p88_0p82")
+
+[node name="ReadTable2Top" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.42, 1.65)
+mesh = SubResource("BoxMesh_0p9_0p06_0p9")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ReadTable2Base" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.2, 1.65)
+mesh = SubResource("BoxMesh_0p44_0p4_0p44")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ReadBook3" type="MeshInstance3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(0.9903, 0, -0.1392, 0, 1, 0, 0.1392, 0, 0.9903, -0.35, 0.47, 1.68)
+mesh = SubResource("BoxMesh_0p26_0p04_0p2")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="ReadTable2Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.23, 1.65)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/SudutBaca_ReadingCorner/ReadTable2Col_Body"]
+shape = SubResource("BoxShape_0p94_0p46_0p94")
+
+[node name="ReadingPlant_NW" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.55, 0, -35.1)
+
+[node name="Pot" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2875, 0)
+mesh = SubResource("CylMesh_0p276_0p207_0p575_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="Soil" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5635, 0)
+mesh = SubResource("CylMesh_0p253_0p253_0p046_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stem1" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.828, 0)
+mesh = SubResource("CylMesh_0p0288_0p0403_0p6325_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FoliageCore" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2075, 0)
+mesh = SubResource("SphMesh_0p414_0p598")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageL" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 1.012, 0.161)
+mesh = SubResource("SphMesh_0p299_0p391")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageR" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.253, 1.081, -0.138)
+mesh = SubResource("SphMesh_0p2875_0p368")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageTop" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046, 1.495, -0.069)
+mesh = SubResource("SphMesh_0p253_0p322")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/ReadingPlant_NW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7763, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/ReadingPlant_NW/Col_Body"]
+shape = SubResource("BoxShape_0p6325_1p5525_0p6325")
+
+[node name="ReadingPlant_SW" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0, -27.4)
+
+[node name="Pot" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2625, 0)
+mesh = SubResource("CylMesh_0p252_0p189_0p525_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="Soil" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5145, 0)
+mesh = SubResource("CylMesh_0p231_0p231_0p042_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stem1" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.756, 0)
+mesh = SubResource("CylMesh_0p0263_0p0368_0p5775_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FoliageCore" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1025, 0)
+mesh = SubResource("SphMesh_0p378_0p546")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageL" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.924, 0.147)
+mesh = SubResource("SphMesh_0p273_0p357")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageR" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.231, 0.987, -0.126)
+mesh = SubResource("SphMesh_0p2625_0p336")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageTop" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042, 1.365, -0.063)
+mesh = SubResource("SphMesh_0p231_0p294")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/ReadingPlant_SW"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7088, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/ReadingPlant_SW/Col_Body"]
+shape = SubResource("BoxShape_0p5775_1p4175_0p5775")
+
+[node name="ReadingPlant_NE" type="Node3D" parent="WindowSide_LeftArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.4, 0, -35)
+
+[node name="Pot" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+mesh = SubResource("CylMesh_0p264_0p198_0p55_16")
+material_override = ExtResource("mat_ceramic_planter")
+
+[node name="Soil" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.539, 0)
+mesh = SubResource("CylMesh_0p242_0p242_0p044_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="Stem1" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.792, 0)
+mesh = SubResource("CylMesh_0p0275_0p0385_0p605_16")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="FoliageCore" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.155, 0)
+mesh = SubResource("SphMesh_0p396_0p572")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageL" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.968, 0.154)
+mesh = SubResource("SphMesh_0p286_0p374")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageR" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.242, 1.034, -0.132)
+mesh = SubResource("SphMesh_0p275_0p352")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="FoliageTop" type="MeshInstance3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.044, 1.43, -0.066)
+mesh = SubResource("SphMesh_0p242_0p308")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="Col_Body" type="StaticBody3D" parent="WindowSide_LeftArea/ReadingPlant_NE"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7425, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowSide_LeftArea/ReadingPlant_NE/Col_Body"]
+shape = SubResource("BoxShape_0p605_1p485_0p605")
+
 [node name="RightOpenArea_StudyAndEvents" type="Node3D" parent="."]
 
 [node name="CommunalStudyTable_1" type="Node3D" parent="RightOpenArea_StudyAndEvents"]
@@ -3412,4 +5882,764 @@ collision_mask = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RightOpenArea_StudyAndEvents/WasteSortingBins/Col_Body"]
 shape = SubResource("BoxShape_1p42_0p9_0p5")
+
+[node name="NorthConcourse_CenterAndWest" type="Node3D" parent="."]
+
+[node name="DirektoriKampus_Kiosk" type="Node3D" parent="NorthConcourse_CenterAndWest"]
+transform = Transform3D(0.9397, 0, -0.342, 0, 1, 0, 0.342, 0, 0.9397, -0.8, 0, -23.5)
+
+[node name="BasePlinth" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("BoxMesh_0p86_0p1_0p54")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="Body" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.02, 0.02)
+mesh = SubResource("BoxMesh_0p68_1p88_0p22")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="WoodAccent" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.02, 0.08)
+mesh = SubResource("BoxMesh_0p72_1p92_0p1")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="ScreenFront" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.32, -0.095)
+mesh = SubResource("BoxMesh_0p56_1p04_0p02")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="DirTitle" type="Label3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.42, -0.115)
+pixel_size = 0.0026
+modulate = Color(0.98, 0.98, 1, 1)
+outline_modulate = Color(0.08, 0.16, 0.28, 1)
+text = "DIREKTORI KAMPUS\nL2 CONCOURSE MAP"
+font_size = 24
+outline_size = 6
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScreenBack" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.32, 0.135)
+mesh = SubResource("BoxMesh_0p56_1p04_0p02")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="DirBackTitle" type="Label3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.42, 0.155)
+pixel_size = 0.0026
+modulate = Color(0.98, 0.98, 1, 1)
+outline_modulate = Color(0.08, 0.16, 0.28, 1)
+text = "CAMPUS DIRECTORY\nGEDUNG UTAMA L2"
+font_size = 24
+outline_size = 6
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Col_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.99, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/DirektoriKampus_Kiosk/Col_Body"]
+shape = SubResource("BoxShape_0p88_1p98_0p56")
+
+[node name="GaleriKaryaMahasiswa_Exhibition" type="Node3D" parent="NorthConcourse_CenterAndWest"]
+
+[node name="ExhibitionCase_1" type="Node3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition"]
+transform = Transform3D(0.9848, 0, -0.1736, 0, 1, 0, 0.1736, 0, 0.9848, -9.2, 0, -17.2)
+
+[node name="BaseKick" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+mesh = SubResource("BoxMesh_2p28_0p14_0p82")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BaseBody" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+mesh = SubResource("BoxMesh_2p36_0p58_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BaseDeck" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("BoxMesh_2p42_0p06_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopCanopy" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+mesh = SubResource("BoxMesh_2p44_0p1_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopLED" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.33, 0)
+mesh = SubResource("BoxMesh_2p22_0p04_0p24")
+material_override = ExtResource("mat_backlight_warm_cream")
+
+[node name="GlassFront" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, -0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassBack" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, 0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="PosterBoard" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_2p08_0p86_0p03")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="PosterImgL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="PosterImgC" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="PosterImgR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="ModelBaseL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="ModelBldgL1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.94, 0.04)
+mesh = SubResource("BoxMesh_0p34_0p24_0p28")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelBldgL2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.99, -0.06)
+mesh = SubResource("BoxMesh_0p22_0p34_0p2")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ModelBaseR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_maket_grass")
+
+[node name="ModelBldgR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.92, 0)
+mesh = SubResource("BoxMesh_0p42_0p2_0p26")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelRoofR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 1.04, 0)
+mesh = SubResource("BoxMesh_0p46_0p04_0p3")
+material_override = ExtResource("mat_maket_track")
+
+[node name="Col_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.23, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_1/Col_Body"]
+shape = SubResource("BoxShape_2p46_2p46_0p98")
+
+[node name="ExhibitionCase_2" type="Node3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition"]
+transform = Transform3D(0.9781, 0, -0.2079, 0, 1, 0, 0.2079, 0, 0.9781, -10.2, 0, -21.2)
+
+[node name="BaseKick" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+mesh = SubResource("BoxMesh_2p28_0p14_0p82")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BaseBody" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+mesh = SubResource("BoxMesh_2p36_0p58_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BaseDeck" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("BoxMesh_2p42_0p06_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopCanopy" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+mesh = SubResource("BoxMesh_2p44_0p1_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopLED" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.33, 0)
+mesh = SubResource("BoxMesh_2p22_0p04_0p24")
+material_override = ExtResource("mat_backlight_warm_cream")
+
+[node name="GlassFront" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, -0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassBack" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, 0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="PosterBoard" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_2p08_0p86_0p03")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="PosterImgL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="PosterImgC" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="PosterImgR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="ModelBaseL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="ModelBldgL1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.94, 0.04)
+mesh = SubResource("BoxMesh_0p34_0p24_0p28")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelBldgL2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.99, -0.06)
+mesh = SubResource("BoxMesh_0p22_0p34_0p2")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ModelBaseR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_maket_grass")
+
+[node name="ModelBldgR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.92, 0)
+mesh = SubResource("BoxMesh_0p42_0p2_0p26")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelRoofR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 1.04, 0)
+mesh = SubResource("BoxMesh_0p46_0p04_0p3")
+material_override = ExtResource("mat_maket_track")
+
+[node name="ExhibitionHeader" type="Label3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 2.58, -0.45)
+pixel_size = 0.0028
+modulate = Color(0.98, 0.95, 0.88, 1)
+outline_modulate = Color(0.24, 0.16, 0.11, 1)
+text = "GALERI KARYA MAHASISWA • STUDENT EXHIBITION"
+font_size = 24
+outline_size = 6
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Col_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.23, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_2/Col_Body"]
+shape = SubResource("BoxShape_2p46_2p46_0p98")
+
+[node name="ExhibitionCase_3" type="Node3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition"]
+transform = Transform3D(0.9703, 0, -0.2419, 0, 1, 0, 0.2419, 0, 0.9703, -11.2, 0, -25.2)
+
+[node name="BaseKick" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+mesh = SubResource("BoxMesh_2p28_0p14_0p82")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BaseBody" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+mesh = SubResource("BoxMesh_2p36_0p58_0p88")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BaseDeck" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("BoxMesh_2p42_0p06_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostFR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, -0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PostBR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 1.56, 0.42)
+mesh = SubResource("BoxMesh_0p06_1p62_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopCanopy" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+mesh = SubResource("BoxMesh_2p44_0p1_0p94")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="TopLED" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.33, 0)
+mesh = SubResource("BoxMesh_2p22_0p04_0p24")
+material_override = ExtResource("mat_backlight_warm_cream")
+
+[node name="GlassFront" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, -0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassBack" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, 0.43)
+mesh = SubResource("BoxMesh_2p24_1p56_0p025")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="GlassSideR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16, 1.56, 0)
+mesh = SubResource("BoxMesh_0p025_1p56_0p8")
+material_override = ExtResource("mat_glass_display")
+
+[node name="PosterBoard" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_2p08_0p86_0p03")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="PosterImgL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="PosterImgC" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="PosterImgR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66, 1.76, 0)
+mesh = SubResource("BoxMesh_0p58_0p68_0p04")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="ModelBaseL" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_rug_warm_beige")
+
+[node name="ModelBldgL1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.94, 0.04)
+mesh = SubResource("BoxMesh_0p34_0p24_0p28")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelBldgL2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.99, -0.06)
+mesh = SubResource("BoxMesh_0p22_0p34_0p2")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="ModelBaseR" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.8, 0)
+mesh = SubResource("BoxMesh_0p78_0p04_0p54")
+material_override = ExtResource("mat_maket_grass")
+
+[node name="ModelBldgR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 0.92, 0)
+mesh = SubResource("BoxMesh_0p42_0p2_0p26")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="ModelRoofR1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54, 1.04, 0)
+mesh = SubResource("BoxMesh_0p46_0p04_0p3")
+material_override = ExtResource("mat_maket_track")
+
+[node name="Col_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.23, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/GaleriKaryaMahasiswa_Exhibition/ExhibitionCase_3/Col_Body"]
+shape = SubResource("BoxShape_2p46_2p46_0p98")
+
+[node name="BangkuPilar_PillarBench" type="Node3D" parent="NorthConcourse_CenterAndWest"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.36, 0, -29.04)
+
+[node name="BenchKickBase" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+mesh = SubResource("CylMesh_1p38_1p38_0p14_24")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BenchBody" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27, 0)
+mesh = SubResource("CylMesh_1p48_1p44_0p26_24")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="BenchSeatRing" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0)
+mesh = SubResource("CylMesh_1p54_1p52_0p07_24")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="PlanterDrum" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, 0)
+mesh = SubResource("CylMesh_0p92_0p96_0p46_24")
+material_override = ExtResource("mat_wood_oak_warm")
+
+[node name="PlanterRim" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+mesh = SubResource("CylMesh_0p96_0p96_0p06_24")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PlanterSoil" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("CylMesh_0p88_0p88_0p04_20")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="PlanterLeaf_0" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64, 1.08, 0)
+mesh = SubResource("SphMesh_0p28_0p36")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5178, 1.08, 0.3762)
+mesh = SubResource("SphMesh_0p23_0p3")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1978, 1.08, 0.6087)
+mesh = SubResource("SphMesh_0p28_0p36")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_3" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1978, 1.08, 0.6087)
+mesh = SubResource("SphMesh_0p23_0p3")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_4" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5178, 1.08, 0.3762)
+mesh = SubResource("SphMesh_0p28_0p36")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_5" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.64, 1.08, 0)
+mesh = SubResource("SphMesh_0p23_0p3")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_6" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5178, 1.08, -0.3762)
+mesh = SubResource("SphMesh_0p28_0p36")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_7" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1978, 1.08, -0.6087)
+mesh = SubResource("SphMesh_0p23_0p3")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_8" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1978, 1.08, -0.6087)
+mesh = SubResource("SphMesh_0p28_0p36")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="PlanterLeaf_9" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5178, 1.08, -0.3762)
+mesh = SubResource("SphMesh_0p23_0p3")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BenchCol_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/BangkuPilar_PillarBench/BenchCol_Body"]
+shape = SubResource("BoxShape_3p1_0p96_3p1")
+
+[node name="WestWall_VendingAndBins" type="Node3D" parent="NorthConcourse_CenterAndWest"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -19.05, 0, -22.2)
+
+[node name="VendingBody" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0.98, 0)
+mesh = SubResource("BoxMesh_1p12_1p96_0p78")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="VendingSideTrim" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 1, 0.05)
+mesh = SubResource("BoxMesh_1p16_2_0p66")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="VendingGlass" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 1.28, -0.39)
+mesh = SubResource("BoxMesh_0p78_1p18_0p03")
+material_override = ExtResource("mat_glass_display")
+
+[node name="VendingBacklight" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 1.28, -0.24)
+mesh = SubResource("BoxMesh_0p74_1p14_0p03")
+material_override = ExtResource("mat_backlight_warm_cream")
+
+[node name="VendingRow1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 1.62, -0.31)
+mesh = SubResource("BoxMesh_0p72_0p08_0p14")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="VendingRow2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 1.38, -0.31)
+mesh = SubResource("BoxMesh_0p72_0p08_0p14")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="VendingRow3" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 1.14, -0.31)
+mesh = SubResource("BoxMesh_0p72_0p08_0p14")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="VendingRow4" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 0.9, -0.31)
+mesh = SubResource("BoxMesh_0p72_0p08_0p14")
+material_override = ExtResource("mat_maket_track")
+
+[node name="VendingKeypad" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 1.24, -0.39)
+mesh = SubResource("BoxMesh_0p2_0p42_0p04")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="VendingScreen" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 1.56, -0.4)
+mesh = SubResource("BoxMesh_0p16_0p14_0p02")
+material_override = ExtResource("mat_screen_kiosk_glow")
+
+[node name="VendingPickup" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 0.42, -0.38)
+mesh = SubResource("BoxMesh_0p78_0p28_0p06")
+material_override = ExtResource("mat_metal_charcoal_trim")
+
+[node name="VendingHeader" type="Label3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.75, 1.91, -0.41)
+pixel_size = 0.0022
+modulate = Color(0.18, 0.22, 0.3, 1)
+outline_modulate = Color(1, 1, 1, 1)
+text = "DRINKS & SNACKS"
+font_size = 18
+outline_size = 6
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VendingCol_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 1.01, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins/VendingCol_Body"]
+shape = SubResource("BoxShape_1p18_2p02_0p82")
+
+[node name="BinYellow" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.41, -0.14)
+mesh = SubResource("BoxMesh_0p44_0p82_0p44")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BinYellowLid" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.86, -0.14)
+mesh = SubResource("BoxMesh_0p46_0p12_0p46")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BinGreen" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0.41, -0.14)
+mesh = SubResource("BoxMesh_0p44_0p82_0p44")
+material_override = ExtResource("mat_foliage_anime_green")
+
+[node name="BinGreenLid" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0.86, -0.14)
+mesh = SubResource("BoxMesh_0p46_0p12_0p46")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BinBlue" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.26, 0.41, -0.14)
+mesh = SubResource("BoxMesh_0p44_0p82_0p44")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BinBlueLid" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.26, 0.86, -0.14)
+mesh = SubResource("BoxMesh_0p46_0p12_0p46")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BinsLabel" type="Label3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.78, 0.56, -0.38)
+pixel_size = 0.0022
+modulate = Color(0.98, 0.96, 0.9, 1)
+outline_modulate = Color(0.18, 0.14, 0.1, 1)
+text = "PLASTIK | ORGANIK | KERTAS"
+font_size = 16
+outline_size = 6
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BinsCol_Body" type="StaticBody3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0.47, -0.14)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins/BinsCol_Body"]
+shape = SubResource("BoxShape_1p46_0p94_0p5")
+
+[node name="WallBoardFrame" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 1.66, 0.32)
+mesh = SubResource("BoxMesh_1p42_0p96_0p06")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="WallBoardCork" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 1.66, 0.29)
+mesh = SubResource("BoxMesh_1p3_0p84_0p03")
+material_override = ExtResource("mat_cork_board")
+
+[node name="WallNote1" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 1.76, 0.27)
+mesh = SubResource("BoxMesh_0p34_0p36_0p015")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="WallNote2" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.78, 0.27)
+mesh = SubResource("BoxMesh_0p38_0p32_0p015")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="WallNote3" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.12, 1.54, 0.27)
+mesh = SubResource("BoxMesh_0p32_0p34_0p015")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="WallNote4" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/WestWall_VendingAndBins"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 1.46, 0.27)
+mesh = SubResource("BoxMesh_0p42_0p28_0p015")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="NorthAtrium_HangingBanners" type="Node3D" parent="NorthConcourse_CenterAndWest"]
+
+[node name="BannerMidE" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 4.9, -15.5)
+mesh = SubResource("BoxMesh_0p85_2_0p03")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BannerMidE_Crest" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 4.8, 5.05, -15.5)
+mesh = SubResource("CylMesh_0p2_0p2_0p04_16")
+material_override = ExtResource("mat_metal_gold_brass")
+
+[node name="BannerMidE_Rod" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 5.92, -15.5)
+mesh = SubResource("BoxMesh_1_0p05_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BannerMidW" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 4.9, -15.5)
+mesh = SubResource("BoxMesh_0p85_2_0p03")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BannerMidW_Crest" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -4.8, 5.05, -15.5)
+mesh = SubResource("CylMesh_0p2_0p2_0p04_16")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BannerMidW_Rod" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 5.92, -15.5)
+mesh = SubResource("BoxMesh_1_0p05_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BannerNorthE" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 4.9, -27.5)
+mesh = SubResource("BoxMesh_0p85_2_0p03")
+material_override = ExtResource("mat_accent_navy_banner")
+
+[node name="BannerNorthE_Crest" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 4.8, 5.05, -27.5)
+mesh = SubResource("CylMesh_0p2_0p2_0p04_16")
+material_override = ExtResource("mat_metal_gold_brass")
+
+[node name="BannerNorthE_Rod" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 5.92, -27.5)
+mesh = SubResource("BoxMesh_1_0p05_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
+
+[node name="BannerNorthW" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 4.9, -27.5)
+mesh = SubResource("BoxMesh_0p85_2_0p03")
+material_override = ExtResource("mat_accent_amber_banner")
+
+[node name="BannerNorthW_Crest" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -4.8, 5.05, -27.5)
+mesh = SubResource("CylMesh_0p2_0p2_0p04_16")
+material_override = ExtResource("mat_paper_offwhite")
+
+[node name="BannerNorthW_Rod" type="MeshInstance3D" parent="NorthConcourse_CenterAndWest/NorthAtrium_HangingBanners"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 5.92, -27.5)
+mesh = SubResource("BoxMesh_1_0p05_0p05")
+material_override = ExtResource("mat_wood_walnut_dark")
 
