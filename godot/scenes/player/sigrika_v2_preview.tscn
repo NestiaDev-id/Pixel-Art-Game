@@ -1,0 +1,69 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/sigrika_v2_preview.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://assets/actors/Sigrika_v2/sigrika_v2.glb" id="2_sigrika_v2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_preview"]
+sky_top_color = Color(0.38, 0.56, 0.84, 1)
+sky_horizon_color = Color(0.78, 0.84, 0.92, 1)
+ground_bottom_color = Color(0.42, 0.41, 0.4, 1)
+ground_horizon_color = Color(0.76, 0.78, 0.8, 1)
+
+[sub_resource type="Sky" id="Sky_preview"]
+sky_material = SubResource("ProceduralSkyMaterial_preview")
+
+[sub_resource type="Environment" id="Environment_preview"]
+background_mode = 2
+sky = SubResource("Sky_preview")
+ambient_light_source = 3
+ambient_light_sky_contribution = 0.7
+tonemap_mode = 3
+ssao_enabled = true
+ssao_radius = 1.0
+ssao_intensity = 1.5
+ssao_light_affect = 0.1
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_floor"]
+size = Vector2(12, 12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_floor"]
+albedo_color = Color(0.72, 0.7, 0.67, 1)
+roughness = 0.9
+
+[node name="SigrikaV2Preview" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_preview")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.819152, -0.32899, 0.469846, 0, 0.819152, 0.573576, -0.573576, -0.469846, 0.67101, 0, 5, 0)
+light_color = Color(1, 0.957, 0.875, 1)
+light_energy = 1.25
+shadow_enabled = true
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_floor")
+surface_material_override/0 = SubResource("StandardMaterial3D_floor")
+
+[node name="SigrikaV2" parent="." instance=ExtResource("2_sigrika_v2")]
+
+[node name="CameraPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.4)
+current = true
+fov = 45.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer"]
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 660.0
+offset_bottom = 142.0
+
+[node name="StatusLabel" type="Label" parent="CanvasLayer/PanelContainer"]
+layout_mode = 2
+text = "Sigrika_v2 Preview"
