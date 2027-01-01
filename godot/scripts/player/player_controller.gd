@@ -1,6 +1,7 @@
 extends CharacterBody3D
 
 const FootIKModifierScript = preload("res://scripts/player/foot_ik_modifier.gd")
+const SigrikaV2SpringBonesScript = preload("res://scripts/player/sigrika_v2_spring_bones.gd")
 
 @export_group("Movement")
 @export var walk_speed: float = 3.0
@@ -28,10 +29,19 @@ const FootIKModifierScript = preload("res://scripts/player/foot_ik_modifier.gd")
 @export var foot_ray_up_offset: float = 0.45
 @export var foot_ray_down_distance: float = 0.65
 @export var max_pelvis_drop: float = 0.35
-@export var foot_height_offset: float = 0.118
+@export var foot_height_offset: float = 0.117
 @export var ik_blend_speed: float = 14.0
 @export var align_foot_to_normal: bool = true
 @export var max_foot_tilt_deg: float = 25.0
+
+@export_group("Secondary Physics")
+@export var enable_spring_bones: bool = true
+@export_range(0.2, 2.5, 0.05) var hair_stiffness_scale: float = 1.0
+@export_range(0.2, 2.5, 0.05) var skirt_stiffness_scale: float = 1.0
+@export_range(0.0, 2.0, 0.05) var spring_gravity_scale: float = 1.0
+
+@export_group("Animation")
+@export var use_mixamo_fallback: bool = false
 
 # Node references
 @onready var model_pivot: Node3D = $ModelPivot
@@ -39,7 +49,7 @@ const FootIKModifierScript = preload("res://scripts/player/foot_ik_modifier.gd")
 @onready var camera_arm: SpringArm3D = get_node_or_null("CameraArm")
 @onready var animation_player: AnimationPlayer = get_node_or_null("AnimationPlayer")
 @onready var animation_tree: AnimationTree = get_node_or_null("AnimationTree")
-@onready var skeleton: Skeleton3D = get_node_or_null("ModelPivot/Untitled_sigrika/Sigrika/Sigrika_arm/GeneralSkeleton")
+@onready var skeleton: Skeleton3D = get_node_or_null("ModelPivot/SigrikaV2/R2T1XigelikaMd10011_LOD1_Skeleton/GeneralSkeleton")
 
 # Physics & animation state
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
@@ -55,6 +65,10 @@ var _stair_smooth_y: float = 0.0
 var _camera_base_y: float = 1.45
 var _model_base_y: float = 0.0
 var _foot_ik: SkeletonModifier3D = null
+var _spring_bones: SpringBoneSimulator3D = null
+var _last_spring_config: Array = []
+var _face_mat: ShaderMaterial = null
+var _head_bone_idx: int = -1
 var _exclude_rids: Array[RID] = []
 
 func _ready() -> void:
@@ -68,16 +82,98 @@ func _ready() -> void:
 	if camera_arm:
 		_camera_base_y = camera_arm.position.y
 
-	# Sembunyikan mesh visualizer collider MMD (482 rigid body kapsul)
-	_hide_rigid_body_meshes(model_pivot)
+	if skeleton == null and model_pivot != null:
+		skeleton = model_pivot.find_child("GeneralSkeleton", true, false) as Skeleton3D
 
 	# Aktifkan AnimationTree & ambil StateMachine playback handle
 	if animation_tree:
+		_apply_animation_set()
 		animation_tree.active = true
 		_state_playback = animation_tree.get(&"parameters/playback") as AnimationNodeStateMachinePlayback
 
 	_exclude_rids = [get_rid()]
+	# Modifier order under GeneralSkeleton: FootIKModifier3D -> SpringBoneSimulator3D
 	_setup_foot_ik()
+	_setup_spring_bones()
+	_setup_face_sdf_tracking()
+
+
+func _apply_animation_set() -> void:
+	if not use_mixamo_fallback or animation_tree == null:
+		return
+	var sm := animation_tree.tree_root as AnimationNodeStateMachine
+	if sm == null:
+		return
+	sm = sm.duplicate(true) as AnimationNodeStateMachine
+	var loco := sm.get_node(&"Locomotion") as AnimationNodeBlendSpace1D
+	if loco:
+		for i in range(loco.get_blend_point_count()):
+			var node := loco.get_blend_point_node(i) as AnimationNodeAnimation
+			if node == null:
+				continue
+			if i == 0:
+				node.animation = &"Mixamo_Idle"
+			elif i == 1:
+				node.animation = &"Mixamo_Walk"
+			elif i == 2:
+				node.animation = &"Mixamo_Run"
+	var jump_node := sm.get_node(&"Jump") as AnimationNodeAnimation
+	if jump_node:
+		jump_node.animation = &"Mixamo_Jump"
+		jump_node.use_custom_timeline = true
+		jump_node.start_offset = 0.68
+		jump_node.timeline_length = 1.05
+		jump_node.stretch_time_scale = false
+	animation_tree.tree_root = sm
+
+
+func _setup_spring_bones() -> void:
+	if skeleton == null:
+		return
+	_spring_bones = SigrikaV2SpringBonesScript.attach_to_skeleton(skeleton)
+	_sync_spring_bone_settings()
+
+
+func _sync_spring_bone_settings() -> void:
+	if _spring_bones == null:
+		return
+	var cfg := [enable_spring_bones, hair_stiffness_scale, skirt_stiffness_scale, spring_gravity_scale]
+	if cfg == _last_spring_config:
+		return
+	_last_spring_config = cfg
+	SigrikaV2SpringBonesScript.apply_tuning(
+		_spring_bones,
+		enable_spring_bones,
+		hair_stiffness_scale,
+		skirt_stiffness_scale,
+		spring_gravity_scale
+	)
+
+
+func _setup_face_sdf_tracking() -> void:
+	if skeleton == null:
+		return
+	_head_bone_idx = skeleton.find_bone("Head")
+	var mesh_node := model_pivot.find_child("R2T1XigelikaMd10011_LOD1", true, false) as MeshInstance3D
+	if mesh_node == null:
+		return
+	for s in range(mesh_node.get_surface_override_material_count()):
+		var mat := mesh_node.get_active_material(s) as ShaderMaterial
+		if mat != null and mat.shader != null and mat.shader.resource_path.ends_with("sigrika_v2_face_sdf.gdshader"):
+			_face_mat = mat
+			break
+
+
+func _sync_face_sdf_basis() -> void:
+	if _face_mat == null or skeleton == null or _head_bone_idx < 0:
+		return
+	var head_global := skeleton.global_transform * skeleton.get_bone_global_pose(_head_bone_idx)
+	var fwd := head_global.basis.z
+	var right := -head_global.basis.x
+	if fwd.length_squared() > 1e-6:
+		_face_mat.set_shader_parameter(&"head_forward", fwd.normalized())
+	if right.length_squared() > 1e-6:
+		_face_mat.set_shader_parameter(&"head_right", right.normalized())
 
 
 func _setup_foot_ik() -> void:
@@ -105,14 +201,7 @@ func _sync_foot_ik_settings() -> void:
 
 func _process(delta: float) -> void:
 	_decay_stair_smooth_offset(delta)
-
-func _hide_rigid_body_meshes(node: Node) -> void:
-	for child in node.get_children():
-		if child is MeshInstance3D:
-			# Hanya pertahankan mesh tubuh utama Sigrika (Sigrika_mesh)
-			if not ("sigrika" in child.name.to_lower()):
-				child.visible = false
-		_hide_rigid_body_meshes(child)
+	_sync_face_sdf_basis()
 
 func _physics_process(delta: float) -> void:
 	var grounded_before_move := is_on_floor() or _snapped_to_stairs_last_frame
@@ -212,12 +301,16 @@ func _physics_process(delta: float) -> void:
 		grounded_now = false
 		if _foot_ik:
 			_foot_ik.reset_state()
+		if _spring_bones:
+			_spring_bones.reset()
 		global_position = _last_safe_position + Vector3(0.0, 0.25, 0.0)
 
 	# 9. Probe raycast kaki untuk Foot IK & pelvis grounding
 	if _foot_ik:
 		_sync_foot_ik_settings()
 		_foot_ik.update_ground_probes(grounded_now, collision_mask, _exclude_rids)
+	if _spring_bones:
+		_sync_spring_bone_settings()
 
 func _run_body_test_motion(from: Transform3D, motion: Vector3, result: PhysicsTestMotionResult3D = null) -> bool:
 	if result == null:
